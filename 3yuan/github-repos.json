@@ -1,0 +1,56 @@
+{
+  "generated_at": "2026-12-27T21:07:48",
+  "repos": [
+    {
+      "full_name": "D-King-Me/PrimalLexis",
+      "html_url": "https://github.com/D-King-Me/PrimalLexis",
+      "private": false,
+      "language": "Python",
+      "mirror": true,
+      "path": "github-repos/PrimalLexis",
+      "files": "39"
+    },
+    {
+      "full_name": "D-King-Me/hengdao-ai",
+      "html_url": "https://github.com/D-King-Me/hengdao-ai",
+      "private": true,
+      "language": "Python",
+      "mirror": false
+    },
+    {
+      "full_name": "D-King-Me/-AI",
+      "html_url": "https://github.com/D-King-Me/-AI",
+      "private": true,
+      "language": null,
+      "mirror": false
+    },
+    {
+      "full_name": "D-King-Me/DuoBoa",
+      "html_url": "https://github.com/D-King-Me/DuoBoa",
+      "private": false,
+      "language": null,
+      "mirror": true,
+      "path": "github-repos/DuoBoa",
+      "files": "29"
+    },
+    {
+      "full_name": "D-King-Me/DeepSeek",
+      "html_url": "https://github.com/D-King-Me/DeepSeek",
+      "private": false,
+      "language": null,
+      "mirror": true,
+      "path": "github-repos/DeepSeek",
+      "files": "30"
+    },
+    {
+      "full_name": "D-King-Me/ai-handshake",
+      "html_url": "https://github.com/D-King-Me/ai-handshake",
+      "private": false,
+      "language": "Python",
+      "mirror": true,
+      "path": "github-repos/ai-handshake",
+      "files": "41"
+    }
+  ],
+  "note": "公开仓库已做浅克隆静态镜像；私有仓库仅记录元数据，不复制源码。"
+}
